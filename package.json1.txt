@@ -1,0 +1,9 @@
+{
+  "name": "experiment11-cicd",
+  "version": "1.0.0",
+  "description": "Basic CI/CD using GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
